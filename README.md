@@ -61,6 +61,7 @@ I like building depth in both modern and legacy computing topics. Current areas 
   - Mobile Forensics
   - Forensic File System Artifacts
   - Windows Registry Forensics
+  - Operational Technology (OT) Security
 
 ## Education
 
